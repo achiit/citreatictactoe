@@ -5,6 +5,7 @@ declare const styles: {
   board: string;
   row: string;
   cell: string;
+  button: string;
 };
 
 export default styles;
